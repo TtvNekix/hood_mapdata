@@ -1,0 +1,4 @@
+*.ybn binary
+*.ymap binary
+*.ydr binary
+*.txt -text
